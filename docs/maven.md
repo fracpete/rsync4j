@@ -4,7 +4,7 @@ Add the following artifact to your dependencies of your `pom.xml` for Windows64 
     <dependency>
       <groupId>com.github.fracpete</groupId>
       <artifactId>rsync4j-windows64</artifactId>
-      <version>3.3.0-8</version>
+      <version>3.3.0-11</version>
     </dependency>
 ```
 
